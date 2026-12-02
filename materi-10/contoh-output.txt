@@ -1,0 +1,9 @@
+$ node pengguna.js 1
+Memuat pengguna 1...
+Nama: Andi Pratama
+Email: andi@example.com
+Pencarian selesai.
+
+$ node pengguna.js 9999
+Pengguna tidak ditemukan.
+Pencarian selesai.

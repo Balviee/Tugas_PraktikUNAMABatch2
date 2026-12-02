@@ -1,0 +1,4 @@
+Sesi A — 2 tiket dipesan. Sisa 3.
+Sesi B — Sisa 3.
+Sesi A — Pemesanan 4 tiket ditolak. Sisa 3.
+Hoisting — declaration berhasil; expression menghasilkan ReferenceError.

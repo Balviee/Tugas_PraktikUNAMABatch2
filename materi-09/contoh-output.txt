@@ -1,0 +1,6 @@
+BK-001 · Dasar HTML · Fisik · Maksimal 7 hari
+BK-002 · Dasar JavaScript · Digital · Maksimal 3 hari
+BK-001 berhasil dipinjam.
+BK-001 sudah dipinjam.
+BK-001 berhasil dikembalikan.
+Method publik dibagi lewat prototype: true.

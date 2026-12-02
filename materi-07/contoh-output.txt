@@ -1,0 +1,6 @@
+STRUK KANTIN
+Roti x2      Rp40.000
+Susu x1      Rp15.000
+Subtotal     Rp55.000
+Diskon       Rp5.500
+Total        Rp49.500
