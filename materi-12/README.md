@@ -2,7 +2,7 @@
 
 **Proyek — Panel sesi belajar.** Buat aplikasi React dengan Vite dan JSX. Tampilkan profil mentor serta penghitung waktu sesi.
 
-- Buat satu class component sederhana untuk salam dan gunakan function component untuk `MentorCard`, `CustomButton`, dan `SessionTimer`. Kirim data mentor melalui props dan tampilkan minimal dua kartu dengan data berbeda.
+- Buat satu class component (gunakan functional component saja jika tidak bisa) sederhana untuk salam dan gunakan function component untuk `MentorCard`, `CustomButton`, dan `SessionTimer`. Kirim data mentor melalui props dan tampilkan minimal dua kartu dengan data berbeda.
 - Gunakan `className` dan prop `style` untuk variasi kartu. Teruskan atribut seperti `disabled` dari `CustomButton` dengan rest props.
 - Gunakan `useState` untuk detik dan status timer. Buat tombol mulai, jeda, reset, serta tampilkan/sembunyikan timer. Gunakan `useEffect` untuk menjalankan interval saat aktif dan membersihkannya saat dijeda atau komponen dilepas.
 
