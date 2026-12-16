@@ -1,0 +1,297 @@
+/* RESET DAN PENGATURAN DASAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* HEADER DENGAN FLEXBOX */
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.header-content {
+  width: calc(100% - 40px);
+  max-width: 1200px;
+  min-height: 75px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1d4ed8;
+}
+
+.logo span {
+  color: #60a5fa;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navigation a {
+  color: #475569;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+  color: #2563eb;
+}
+
+/* KONTTAINER UTAMA */
+.container {
+  width: calc(100% - 40px);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* INTRO / JUDUL */
+.intro {
+  padding: 3rem 0 2rem;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+.subtitle {
+  margin-bottom: 0.5rem;
+  color: #2563eb;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.intro h1 {
+  margin-bottom: 0.8rem;
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.intro > p:last-child {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* GALERI MENGGUNAKAN CSS GRID */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+/* KARTU PROYEK */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  animation: fadeIn 0.8s ease both;
+}
+
+/* PSEUDO-CLASS HOVER */
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.12);
+}
+
+/* GAMBAR PROYEK */
+.project-image {
+  width: 100%;
+  overflow: hidden;
+  background-color: #dbeafe;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.05);
+}
+
+/* INFORMASI PROYEK */
+.project-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  padding: 1.25rem;
+}
+
+/* LABEL KATEGORI */
+.category {
+  display: inline-block;
+  margin-bottom: 0.7rem;
+  padding: 0.3rem 0.8rem;
+
+  background-color: #eff6ff;
+  color: #2563eb;
+
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* JUDUL KARTU */
+.project-info h2 {
+  position: relative;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.6rem;
+  font-size: 1.15rem;
+  color: #1e293b;
+}
+
+/* PSEUDO-ELEMENT GARIS AKSEN */
+.project-info h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 3px;
+  background-color: #2563eb;
+  border-radius: 5px;
+}
+
+/* DESKRIPSI */
+.project-info p {
+  margin-bottom: 1rem;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* TAUTAN DETAIL */
+.project-info a {
+  display: inline-block;
+  margin-top: auto;
+  padding: 0.6rem 0;
+
+  color: #2563eb;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.project-info a:hover {
+  color: #1e40af;
+}
+
+/* PSEUDO-CLASS FOKUS KEYBOARD */
+.project-info a:focus-visible,
+.navigation a:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+
+/* FOOTER */
+.footer {
+  padding: 1.5rem;
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* ANIMASI MASUK */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET: MULAI 640 PX */
+@media (min-width: 640px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .intro h1 {
+    font-size: 2.3rem;
+  }
+}
+
+/* DESKTOP: MULAI 1024 PX */
+@media (min-width: 1024px) {
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .intro {
+    padding: 4rem 0 2.5rem;
+  }
+}
+
+/* HP KECIL */
+@media (max-width: 375px) {
+  .header-content {
+    width: calc(100% - 24px);
+  }
+
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .navigation {
+    gap: 0.7rem;
+  }
+
+  .navigation a {
+    font-size: 0.8rem;
+  }
+
+  .intro h1 {
+    font-size: 1.6rem;
+  }
+
+  .gallery {
+    gap: 1rem;
+  }
+}
