@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pendaftaran Workshop Kampus</title>
+  </head>
+  <body>
+    <!-- HEADER: Informasi utama workshop -->
+    <header>
+      <h1>Workshop Web Dasar</h1>
+      <p>Belajar membangun website dari dasar bersama komunitas kampus.</p>
+    </header>
+
+    <!-- NAVIGASI -->
+    <nav>
+      <a href="#informasi">Informasi</a> | <a href="#jadwal">Jadwal</a> |
+      <a href="#media">Media</a> |
+      <a href="#pendaftaran">Pendaftaran</a>
+    </nav>
+
+    <main>
+      <!-- INFORMASI WORKSHOP -->
+      <section id="informasi">
+        <h2>Informasi Workshop</h2>
+        <p>
+          Workshop Web Dasar merupakan kegiatan pembelajaran yang ditujukan bagi
+          mahasiswa yang ingin mempelajari pengembangan website.
+        </p>
+        <p>
+          Materi yang dipelajari meliputi
+          <strong>HTML, CSS, dan praktik pembuatan website</strong>.
+        </p>
+      </section>
+
+      <!-- JADWAL WORKSHOP -->
+      <section id="jadwal">
+        <h2>Jadwal Workshop</h2>
+
+        <table border="1">
+          <caption>
+            Jadwal Kegiatan Workshop Web Dasar
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Waktu</th>
+              <th scope="col">Materi</th>
+              <th scope="col">Keterangan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>09.00 - 10.00</td>
+              <td>HTML Dasar</td>
+              <td>Pengenalan struktur HTML</td>
+            </tr>
+            <tr>
+              <td>10.00 - 11.00</td>
+              <td>CSS Dasar</td>
+              <td>Mengenal desain website</td>
+            </tr>
+            <tr>
+              <td>11.00 - 12.00</td>
+              <td>Praktik</td>
+              <td>Membuat halaman website sederhana</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- MEDIA WORKSHOP -->
+      <section id="media">
+        <h2>Media Workshop</h2>
+
+        <h3>Audio Workshop</h3>
+        <p>Dengarkan pengenalan singkat kegiatan workshop.</p>
+
+        <audio controls>
+          <source src="assets/workshop.mp3" type="audio/mpeg" />
+          Browser kamu tidak mendukung pemutar audio.
+        </audio>
+
+        <h3>Video Workshop</h3>
+        <p>Video pengenalan kegiatan workshop.</p>
+
+        <video controls width="400">
+          <source src="assets/workshop.mp4" type="video/mp4" />
+          Browser kamu tidak mendukung pemutar video.
+        </video>
+      </section>
+
+      <!-- FORM PENDAFTARAN -->
+      <section id="pendaftaran">
+        <h2>Formulir Pendaftaran</h2>
+
+        <form action="terima-kasih.html" method="GET">
+          <p>
+            <label for="nama">Nama Lengkap:</label><br />
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              placeholder="Masukkan nama lengkap"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="email">Email:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="contoh@email.com"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="kelas">Pilihan Kelas:</label><br />
+            <select id="kelas" name="kelas" required>
+              <option value="">-- Pilih Kelas --</option>
+              <option value="HTML Dasar">HTML Dasar</option>
+              <option value="CSS Dasar">CSS Dasar</option>
+              <option value="Praktik Web">Praktik Web</option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Tipe Peserta:</legend>
+
+            <input
+              type="radio"
+              id="mahasiswa"
+              name="tipe_peserta"
+              value="Mahasiswa"
+              required
+            />
+            <label for="mahasiswa">Mahasiswa</label><br />
+
+            <input type="radio" id="umum" name="tipe_peserta" value="Umum" />
+            <label for="umum">Umum</label>
+          </fieldset>
+
+          <p>
+            <input
+              type="checkbox"
+              id="persetujuan"
+              name="persetujuan"
+              value="Setuju"
+              required
+            />
+            <label for="persetujuan">
+              Saya menyetujui ketentuan pendaftaran workshop.
+            </label>
+          </p>
+
+          <button type="submit">Daftar Sekarang</button>
+          <button type="reset">Reset Form</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2026 Workshop Web Dasar - UNAMA</p>
+      <p>Diselenggarakan untuk kegiatan pembelajaran mahasiswa.</p>
+    </footer>
+  </body>
+</html>
