@@ -1,0 +1,141 @@
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-07> node kasir.js
+
+DAFTAR PRODUK TERSEDIA
+Roti - Rp20.000
+Susu - Rp15.000
+Air Mineral - Rp5.000
+Nasi Goreng - Rp18.000
+
+================================
+          STRUK KANTIN
+================================
+Roti         x2  Rp40.000
+Susu         x1  Rp15.000
+--------------------------------
+Subtotal              Rp55.000
+Diskon                Rp5.500
+--------------------------------
+Total                 Rp49.500
+--------------------------------
+Status anggota: Ya
+================================
+
+
+PENGUJIAN VALIDASI KUANTITAS
+"" : DITOLAK - Kuantitas "" tidak valid.
+"abc" : DITOLAK - Kuantitas "abc" tidak valid.
+"0" : DITOLAK - Kuantitas "0" harus bilangan bulat positif.
+"-1" : DITOLAK - Kuantitas "-1" tidak valid.
+"1.5" : DITOLAK - Kuantitas "1.5" tidak valid.
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-07> node kasir.js
+
+DAFTAR PRODUK TERSEDIA
+Roti - Rp20.000
+Susu - Rp15.000
+Air Mineral - Rp5.000
+Nasi Goreng - Rp18.000
+
+================================
+          STRUK KANTIN
+================================
+Roti         x2  Rp40.000
+Susu         x1  Rp15.000
+--------------------------------
+Subtotal              Rp55.000
+Diskon                Rp0
+--------------------------------
+Total                 Rp55.000
+--------------------------------
+Status anggota: Tidak
+================================
+
+
+PENGUJIAN VALIDASI KUANTITAS
+"" : DITOLAK - Kuantitas "" tidak valid.
+"abc" : DITOLAK - Kuantitas "abc" tidak valid.
+"0" : DITOLAK - Kuantitas "0" harus bilangan bulat positif.
+"-1" : DITOLAK - Kuantitas "-1" tidak valid.
+"1.5" : DITOLAK - Kuantitas "1.5" tidak valid.
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-07> node kasir.js
+
+DAFTAR PRODUK TERSEDIA
+Roti - Rp20.000
+Susu - Rp15.000
+Air Mineral - Rp5.000
+Nasi Goreng - Rp18.000
+Produk berhasil dihapus dari keranjang.
+
+================================
+          STRUK KANTIN
+================================
+Roti         x2  Rp40.000
+--------------------------------
+Subtotal              Rp40.000
+Diskon                Rp0
+--------------------------------
+Total                 Rp40.000
+--------------------------------
+Status anggota: Ya
+================================
+
+
+PENGUJIAN VALIDASI KUANTITAS
+"" : DITOLAK - Kuantitas "" tidak valid.
+"abc" : DITOLAK - Kuantitas "abc" tidak valid.
+"0" : DITOLAK - Kuantitas "0" harus bilangan bulat positif.
+"-1" : DITOLAK - Kuantitas "-1" tidak valid.
+"1.5" : DITOLAK - Kuantitas "1.5" tidak valid.
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-07> node kasir.js
+
+DAFTAR PRODUK TERSEDIA
+Roti - Rp20.000
+Susu - Rp15.000
+Air Mineral - Rp5.000
+Nasi Goreng - Rp18.000
+Produk berhasil dihapus dari keranjang.
+
+================================
+          STRUK KANTIN
+================================
+Roti         x2  Rp40.000
+Air Mineral  x2  Rp10.000
+--------------------------------
+Subtotal              Rp50.000
+Diskon                Rp5.000
+--------------------------------
+Total                 Rp45.000
+--------------------------------
+Status anggota: Ya
+================================
+
+
+PENGUJIAN VALIDASI KUANTITAS
+"" : DITOLAK - Kuantitas "" tidak valid.
+"abc" : DITOLAK - Kuantitas "abc" tidak valid.
+"0" : DITOLAK - Kuantitas "0" harus bilangan bulat positif.
+"-1" : DITOLAK - Kuantitas "-1" tidak valid.
+"1.5" : DITOLAK - Kuantitas "1.5" tidak valid.
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-07> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
