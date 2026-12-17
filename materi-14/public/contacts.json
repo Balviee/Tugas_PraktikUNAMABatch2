@@ -1,0 +1,20 @@
+[
+  {
+    "id": "contact-001",
+    "nama": "Andi Pratama",
+    "email": "andi@example.com",
+    "kategori": "Teman"
+  },
+  {
+    "id": "contact-002",
+    "nama": "Dinda Putri",
+    "email": "dinda@example.com",
+    "kategori": "Kampus"
+  },
+  {
+    "id": "contact-003",
+    "nama": "Budi Santoso",
+    "email": "budi@example.com",
+    "kategori": "Keluarga"
+  }
+]
