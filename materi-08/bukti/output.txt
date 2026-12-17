@@ -1,0 +1,19 @@
+
+C:\Program Files\nodejs\node.exe .\tugas-unama-batch-2\materi-08\tiket.js
+========== PEMESANAN TIKET ==========
+Sesi A - 2 tiket dipesan. Sisa 3.
+Sesi A: sisa 3 tiket
+Sesi B: sisa 3 tiket
+Sesi A - Pemesanan 4 tiket ditolak. Sisa 3.
+
+========== UJI VALIDASI ==========
+2
+Sesi A - Jumlah tiket harus bilangan bulat positif.
+Sesi A: sisa 3 tiket
+
+========== DEMO HOISTING ==========
+Declaration: Function declaration berhasil dipanggil.
+Expression: ReferenceError - Function expression belum diinisialisasi.
+Setelah deklarasi: Function expression berhasil dipanggil.
+
+========== PROGRAM SELESAI ==========
