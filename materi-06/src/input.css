@@ -1,0 +1,10 @@
+@import "tailwindcss";
+/* Plugin untuk styling form */
+@plugin "@tailwindcss/forms";
+/* Token warna khusus */
+@theme {
+  --color-brand: #2563eb;
+  --color-accent: #0f766e;
+}
+/* Dark mode berbasis class */
+@custom-variant dark (&:where(.dark, .dark *));

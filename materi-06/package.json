@@ -1,0 +1,18 @@
+{
+  "name": "materi-06",
+  "version": "1.0.0",
+  "description": "**Proyek — Form pendaftaran bertema terang dan gelap.** Buat form nama, email, pilihan kelas, serta checkbox persetujuan.",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/forms": "^0.5.11",
+    "tailwindcss": "^4.3.5"
+  }
+}
