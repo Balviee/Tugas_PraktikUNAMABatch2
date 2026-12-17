@@ -1,0 +1,17 @@
+{
+  "name": "materi-05",
+  "version": "1.0.0",
+  "description": "**Proyek — Katalog kelas.** Buat hero dan enam kartu kelas, masing-masing berisi judul, deskripsi, durasi, dan tautan ke informasi pendaftaran.",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
