@@ -1,0 +1,29 @@
+
+C:\Program Files\nodejs\node.exe .\tugas-unama-batch-2\materi-09\perpustakaan.js
+========== SISTEM PERPUSTAKAAN ==========
+
+========== VALIDASI KODE ==========
+BK-001: Valid
+ABC: Ditolak
+
+========== DAFTAR BUKU ==========
+BK-001 | Pemrograman JavaScript | Durasi: 7 hari
+BK-002 | Dasar HTML dan CSS | Durasi: 7 hari
+BK-003 | Belajar React | Durasi: 3 hari
+
+========== UJI PENGEMBALIAN ==========
+"Pemrograman JavaScript" gagal dikembalikan: buku belum dipinjam.
+
+========== UJI PEMINJAMAN ==========
+"Pemrograman JavaScript" berhasil dipinjam.
+"Pemrograman JavaScript" gagal dipinjam: buku sedang dipinjam.
+
+========== UJI PENGEMBALIAN DAN PINJAM ULANG ==========
+"Pemrograman JavaScript" berhasil dikembalikan.
+"Pemrograman JavaScript" berhasil dipinjam.
+
+========== UJI PROTOTYPE ==========
+Method pinjam buku1 dan bukuFisikLain memiliki referensi sama: true
+Method pinjam berasal dari prototype: false
+
+========== PROGRAM SELESAI ==========
