@@ -1,0 +1,78 @@
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-10> node pengguna.js 1
+
+
+========== DEMO CALLBACK ==========
+1. Program dimulai
+2. Program melanjutkan proses
+
+========== DEMO PROMISE ==========
+
+========== PENCARIAN PENGGUNA ==========
+Mencari pengguna dengan ID 1...
+Resolve: Data berhasil diterima
+Reject: Data gagal diproses
+
+Pengguna ditemukan!
+ID    : 1
+Nama  : Leanne Graham
+Email : Sincere@april.biz
+Proses pencarian selesai.
+Promise resolve selesai.
+Promise reject selesai.
+3. Callback dijalankan setelah 1 detik
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-10> node pengguna.js 9999
+
+========== DEMO CALLBACK ==========
+1. Program dimulai
+2. Program melanjutkan proses
+
+========== DEMO PROMISE ==========
+
+========== PENCARIAN PENGGUNA ==========
+Mencari pengguna dengan ID 9999...
+Resolve: Data berhasil diterima
+Pengguna tidak ditemukan (404).
+Proses pencarian selesai.
+Reject: Data gagal diproses
+Promise resolve selesai.
+Promise reject selesai.
+3. Callback dijalankan setelah 1 detik
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-10> node pengguna.js abc
+
+========== DEMO CALLBACK ==========
+1. Program dimulai
+2. Program melanjutkan proses
+
+========== DEMO PROMISE ==========
+
+========== PENCARIAN PENGGUNA ==========
+Input tidak valid!
+ID harus berupa integer positif.
+Request tidak dikirim.
+Proses pencarian selesai.
+Resolve: Data berhasil diterima
+Reject: Data gagal diproses
+Promise resolve selesai.
+Promise reject selesai.
+3. Callback dijalankan setelah 1 detik
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-10> $env:MOCK_MODE="offline"
+>> node pengguna.js 1
+
+========== DEMO CALLBACK ==========
+1. Program dimulai
+2. Program melanjutkan proses
+
+========== DEMO PROMISE ==========
+
+========== PENCARIAN PENGGUNA ==========
+Mencari pengguna dengan ID 1...
+Resolve: Data berhasil diterima
+Terjadi gangguan request!
+Pesan: Simulasi gangguan jaringan: fetch failed
+Proses pencarian selesai.
+Reject: Data gagal diproses
+Promise resolve selesai.
+Promise reject selesai.
+3. Callback dijalankan setelah 1 detik
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-10> Remove-Item Env:MOCK_MODE
+PS C:\UNAMA\Semester 7\Tugas_Praktik\tugas-unama-batch-2\materi-10> 
