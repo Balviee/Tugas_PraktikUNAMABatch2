@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checklist Persiapan Workshop</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <span class="badge">WORKSHOP PLANNER</span>
+        <h1>Checklist Workshop</h1>
+        <p>Pastikan semua persiapan workshop selesai tepat waktu.</p>
+      </header>
+
+      <section class="checklist-card">
+        <form id="form-checklist">
+          <label for="input-item">Tambah persiapan baru</label>
+
+          <div class="input-group">
+            <input
+              type="text"
+              id="input-item"
+              placeholder="Contoh: Siapkan laptop"
+            />
+            <button type="submit" class="btn-tambah">+ Tambah</button>
+          </div>
+
+          <p id="pesan-error" class="pesan-error" role="alert"></p>
+        </form>
+
+        <div class="list-header">
+          <h2>Daftar Persiapan</h2>
+          <span id="jumlah-aktif">0 item aktif</span>
+        </div>
+
+        <ul id="daftar-checklist"></ul>
+
+        <p id="pesan-kosong" class="pesan-kosong">
+          Belum ada checklist. Tambahkan persiapan pertama!
+        </p>
+      </section>
+
+      <footer>
+        <p>Materi 11 - JavaScript DOM dan Event</p>
+      </footer>
+    </main>
+  </body>
+</html>
